@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Fetch chart data from the exam platform.
+2. Parse the line chart to extract exact date codes and whole-dollar integer values for all 12 dates.
+3. Format as a JSON object: {"assignment": "YOUR-ID", "values": {"D01": 123, ...}}.
+4. Commit to GitHub including README.md and extract.txt, then submit the permalink to report.json.
